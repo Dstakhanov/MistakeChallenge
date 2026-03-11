@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mistake Challenge</string>
+    <string name="action_edit">Редактировать</string>
+    <string name="action_delete">Удалить</string>
+    <string name="add_project">Добавить проект</string>
+    <string name="add_mistake">Зафиксировать ошибку</string>
+    <string name="no_projects">Проектов пока нет</string>
+    <string name="no_mistakes">Ошибок ещё нет</string>
+    <string name="daily_goal">Цель в день</string>
+    <string name="overall_progress">Общий прогресс</string>
+    <string name="congratulations">Поздравления!</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+</resources>
